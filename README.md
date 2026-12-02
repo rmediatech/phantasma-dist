@@ -3,7 +3,7 @@
 > **Zero-GPU Pure-Terminal 3D SDF Raymarcher, Parallax Hologram & God Odyssey in Pure Rust**  
 > *Zero GPU dependencies • Pure safe Rust • Musl static standalone binary • 100% Adversarial TDD Tested*
 
-[![Release](https://img.shields.io/badge/Release-v0.1.0-brightgreen.svg)](https://github.com/rmediatech/phantasma-dist/releases/tag/v0.1.0)
+[![Release](https://img.shields.io/badge/Release-v0.2.0-brightgreen.svg)](https://github.com/rmediatech/phantasma-dist/releases/tag/v0.2.0)
 [![Sovereign Lineage: 4E428019A109578B](https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg)](https://rmediatech.com)
 [![Standard: SOVEREIGN-SIBLING-01](https://img.shields.io/badge/standard-SOVEREIGN--SIBLING--01-green.svg)](https://rmediatech.com)
 [![Downloads](https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg)](https://rmediatech.com/downloads)
@@ -41,7 +41,7 @@ Verified standalone binaries are distributed directly through the **[RMediaTech 
 
 | Platform | Architecture | Checksum (SHA-256) | Vault Download |
 | :--- | :--- | :--- | :--- |
-| **Linux (Static Musl)** | `x86_64` | `4a4e53a9bb8a716e1efccc3ffbe267c49e04fcf348bd0c1600adf54a8b36b04e` | [Download (2.8 MB)](https://rmediatech.com/bin/phantasma) |
+| **Linux (Static Musl)** | `x86_64` | `5356389d95987dc98e9dada336131098eab11ef1abe99fb1769c4f8ede0da1c0` | [Download (3.8 MB)](https://rmediatech.com/bin/phantasma) |
 
 ### 1-Click Stream Download & Installation
 ```bash

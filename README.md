@@ -110,7 +110,7 @@ We permanently reject superficial mocks. `phantasma` is tempered across a **Tri-
 
 ```bash
 # Verify cryptographic release provenance
-$ aletheia scan /path/to/phantasma
+$ gpg --verify SHA256SUMS.asc SHA256SUMS && sha256sum -c SHA256SUMS --ignore-missing
 
 # Verify detached OpenPGP signature
 $ gpg --verify phantasma.asc phantasma

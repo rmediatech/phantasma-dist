@@ -72,7 +72,7 @@ gpg --verify phantasma.asc phantasma
 # Render interactive chrome ball odyssey scene
 phantasma --scene chrome-ball
 
-# Verify embedded cryptographic canary digest
+# Verify embedded cryptographic release provenance
 phantasma --verify
 
 # Render Mandelbulb 3D fractal
